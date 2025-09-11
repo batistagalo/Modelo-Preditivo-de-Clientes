@@ -1,4 +1,4 @@
-# DataDrive - Otimização de ENgajamento através de Ciência de Dados
+# DataDrive - Otimização de Engajamento através de Ciência de Dados
 
 ## Contexto e Problema do negócio
 
